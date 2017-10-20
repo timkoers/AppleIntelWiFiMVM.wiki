@@ -80,7 +80,7 @@ Note that the first two are generic driver initialization calls.  The work to ac
     - **Copy firmware into new memory**
     - Select MVM ops (iwlwifi_opmode_table[MVM_OP_MODE])
     - _iwl_op_mode_start(driver and ops)
-    - Set completion variable for firmware load
+    - **Set completion variable for firmware load**
     - **Free iwl_firmware_pieces**
 - iwl-drv.c _iwl_op_mode_start
     - op->ops->start(trans, cfg, fw)
