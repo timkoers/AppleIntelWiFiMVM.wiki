@@ -73,7 +73,8 @@ Note that the first two are generic driver initialization calls.  The work to ac
     - Set up firmware completion var
     - **Initialize driver list using this opmode** (unneeded)
     - **Request firmware**
-- iwl-drv.c iwl_req_fw_callback
+- iwl-drv.c 
+    - **iwl_req_fw_callback**
     - **Allocate iwl_firmware_pieces**
     - **Parse firmware**
     - **Copy firmware into new memory**
