@@ -16,17 +16,17 @@ Note that the first two are generic driver initialization calls.  The work to ac
 - pcie/trans.c iwl_trans_pcie_alloc
     - allocate memory
     - configure locks and firmware write waitq
-    - pci_enable_device
+    - **pci_enable_device**
     - Set PCIe link state
-    - Set PCIe bus mastering (need to confirm)
-    - Set PCIe DMA mask to 36 bits
+    - **Set PCIe bus mastering (need to confirm)**
+    - **Set PCIe DMA mask to 36 bits**
     - pci_request_regions
     - hw_base = pci_ioremap_bar
     - **Write a PCI config byte**
     - iwl_disable_interrupts
         - a few iwl_write32 writes = pcie_trans->ops->write32
     - pci_enable_msi
-    - Read hardware revision
+    - **Read hardware revision**
     - Nasty 8000-series workaround
         - iwl_pcie_prepare_card_hw
         - iwl_set_bit
