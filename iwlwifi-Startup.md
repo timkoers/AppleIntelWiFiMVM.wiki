@@ -22,7 +22,7 @@ Note that the first two are generic driver initialization calls.  The work to ac
     - Set PCIe DMA mask to 36 bits
     - pci_request_regions
     - hw_base = pci_ioremap_bar
-    - Write a PCI config byte
+    - **Write a PCI config byte**
     - iwl_disable_interrupts
         - a few iwl_write32 writes = pcie_trans->ops->write32
     - pci_enable_msi
